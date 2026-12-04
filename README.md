@@ -8,12 +8,13 @@ index.html          Home
 team.html           Our Team
 publications.html   Publications (tabs by year)
 projects.html       Projects (funded: ongoing / completed, and open source)
+teaching.html       Teaching (innovation group RASI, open textbooks, courses, workshops)
 projects/<slug>/    Pages of individual projects
 404.html            Not-found page
 styles.css          All styles
 js/tabs.js          Tabs of the publications and projects pages
 bib/                BibTeX of each publication
-img/                Images (team/, research/, projects/, icons/)
+img/                Images (team/, research/, projects/, teaching/, icons/)
 robots.txt, sitemap.xml
 ```
 
@@ -74,6 +75,15 @@ previous year. The tab is created automatically.
   project card change the disabled link to
   `<li><a class="pl pl-page" href="projects/<slug>/">Project page</a></li>`.
   Add the page to `sitemap.xml`. Logos go in `img/projects/`.
+
+## Add teaching material
+
+`teaching.html` has four sections: **Open textbooks**, **Open courses**, **Course material** and
+**Workshops, schools and tutorials**.
+
+- **Book:** put its cover in `img/teaching/` (JPEG, 600 px wide) and copy one
+  `<article class="book">` block of "Open textbooks".
+- **Open course, course material, workshop or tutorial:** copy one `<article class="project">` block of its section.
 
 ## SEO
 
